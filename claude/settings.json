@@ -26,7 +26,8 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash \"/home/bgrolleman/.claude/statusline-command.sh\""
+    "command": "bash \"/home/bgrolleman/.claude/statusline-command.sh\"",
+    "refreshInterval": 2
   },
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
