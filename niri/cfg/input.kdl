@@ -26,6 +26,11 @@ input {
         //accel-speed 0.0
     }
 
+    // XPPen Artist 16 pen display (DP-3); matched by make/model so it survives connector changes
+    tablet {
+        map-to-output "PNP(UGD) CD161FH 0x00202405"
+    }
+
     //focus-follows-mouse // Automatically focus windows under the mouse pointer
     //workspace-auto-back-and-forth // Enable workspace back & forth switching
 }

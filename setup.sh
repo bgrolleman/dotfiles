@@ -35,6 +35,14 @@ configlink() {
 checkdir ~/.config
 link ~/.profile ~/.dotfiles/profile
 
+# Install packages the niri/noctalia setup needs (Arch/pacman only)
+if command -v pacman >/dev/null; then
+  # screenshot binding (Mod+Shift+S): grim region-grab | satty | wl-copy
+  sudo pacman -S --needed --noconfirm grim slurp satty wl-clipboard
+fi
+checkdir ~/Pictures
+checkdir ~/Pictures/Screenshots
+
 configlink i3
 configlink tmux
 configlink nvim
