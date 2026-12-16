@@ -35,10 +35,11 @@ configlink() {
 checkdir ~/.config
 link ~/.profile ~/.dotfiles/profile
 
-# Install packages the niri/noctalia setup needs (Arch/pacman only)
+# Install packages the hyprland/noctalia setup needs (Arch/pacman only)
 if command -v pacman >/dev/null; then
   # screenshot binding (Mod+Shift+S): grim region-grab | satty | wl-copy
-  sudo pacman -S --needed --noconfirm grim slurp satty wl-clipboard
+  sudo pacman -S --needed --noconfirm grim slurp satty wl-clipboard \
+    hyprland hyprpolkitagent xdg-desktop-portal-hyprland
 fi
 checkdir ~/Pictures
 checkdir ~/Pictures/Screenshots
