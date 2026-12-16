@@ -59,7 +59,7 @@ local menu        = "noctalia msg panel-toggle launcher"
 --   hl.exec_cmd("waybar & hyprpaper & firefox")
 -- end)
 
-local webapp = "/usr/bin/helium-browser --profile-directory=Default --app-id="
+local webapp = "/usr/bin/chromium --profile-directory=Default --app-id="
 
 hl.on("hyprland.start", function ()
     -- ponytail: "splash" is a compositor notification, shown until noctalia's wallpaper is up
@@ -71,7 +71,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd(webapp .. "dlgohinmglaoopaiplliaecdpmnepmga") -- Todoist
     hl.exec_cmd(webapp .. "fmgjjmmmlfnkbppncabfkddbjimcfncm") -- Gmail
     hl.exec_cmd(webapp .. "kjbdgfilnfhdoflbpgamdcdgpehopbep") -- Google Calendar
-    hl.exec_cmd("helium-browser --new-window", { workspace = "1 silent" })
+    hl.exec_cmd("chromium --new-window", { workspace = "1 silent" })
 
     -- Workspace 2: chat
     hl.exec_cmd(webapp .. "hnpfjngllnobngcgfapefoaidbinmjnm") -- WhatsApp
@@ -81,7 +81,7 @@ hl.on("hyprland.start", function ()
     hl.dispatch(hl.dsp.focus({ workspace = 1 }))
 end)
 
--- Web apps share one helium process, so place them by class instead of exec rules
+-- Web apps share one chromium process, so place them by class instead of exec rules
 for class, ws in pairs({
     ["chrome-dlgohinmglaoopaiplliaecdpmnepmga-Default"] = 1, -- Todoist
     ["chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default"] = 1, -- Gmail
