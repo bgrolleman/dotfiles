@@ -33,6 +33,7 @@ enabled = true
 enabled   = true
 position  = "left"
 auto_hide = true
+reserve_space = false # hidden dock otherwise still eats 76px on the left
 
 [bar.main]
 position           = "top"
